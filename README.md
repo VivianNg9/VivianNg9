@@ -25,18 +25,6 @@
 
 ---
 
-### 🗂 Featured Projects
-
-| Project | Business problem | Tools | Outcome |
-|---|---|---|---|
-| [Project name](link) | e.g. Promotion effectiveness for a beverage category | SQL, Power BI | e.g. Flagged X% of promos with negative ROI |
-| [Project name](link) | e.g. Weekly retail sales performance dashboard | Python, Tableau | e.g. One KPI view for category managers |
-| [Project name](link) | e.g. Loyalty customer segmentation | Python, R | e.g. 5 segments with targeting recommendations |
-
-<p align="center"><a href="https://viviannguyen99.vercel.app/"><b>→ See full case studies on my portfolio</b></a></p>
-
----
-
 ### 🛠 Toolkit
 
 **Analysis:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)  
