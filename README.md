@@ -35,11 +35,17 @@
 
 ---
 
-### 🎓 Background
+### 👩‍💻 Current Experience & Background
+**Sales Planning Executive · The Clorox Company**
+- Built an **automation tool** to calculate and reconcile **trade spend accruals** by customer and promotion, replacing manual tracking and improving accrual accuracy
+- Analysed **promotion performance** (uplift vs baseline, spend vs volume, ROI) to help **Account Managers** plan and optimise customer promotions
+- Built recurring **sales and trade analytics reports** and dashboards tracking volume, net revenue, trade rate and forecast vs actual
+- Supported the **Revenue Growth Manager** with data on pricing, promo mix and trade investment to guide revenue growth decisions
+- Cleaned and joined sell-in, promotion and finance data into one reliable view for commercial teams
 
+**Education**
 - **Master of Business Analytics**, Macquarie University (Australia)
 - **Bachelor of Business Administration**, National Economics University (Vietnam)
-- Hands-on experience in **retail and FMCG**, working with sales, store and customer data
 
 ---
 
