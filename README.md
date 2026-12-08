@@ -1,5 +1,4 @@
-<h1 align="center">Vivian Nguyen</h1>
-<h3 align="center">Commercial & Retail Analytics · FMCG · Business Intelligence</h3>
+<h3 align="center">Commercial & Retail Analytics · FMCG · Business Intelligence</h1>
 
 <p align="center">
   I help FMCG and retail teams turn sales, shopper and supply data into decisions:<br>
