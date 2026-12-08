@@ -1,100 +1,61 @@
-<!-- Profile Views -->
-![](https://komarev.com/ghpvc/?username=VivianNg9)
-
-<h1 align="center">Hi there 👋🏻 Welcome to my Data Journey </h1>
+<h1 align="center">Vivian Nguyen</h1>
+<h3 align="center">Commercial & Retail Analytics · FMCG · Business Intelligence</h3>
 
 <p align="center">
-  <!-- <img src="https://gifdb.com/images/high/data-analysis-metrics-diagram-animation-g57rvdijwrl404kj.gif" width="300" alt="Data analytics animated GIF"/> -->
-  <img src=https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTdlOHc0MmZmdzVxNjNiYXRncTQxaXF2dTNsdGZjdW13eW44bXk2eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TncmRRvEGVoVcHgaAb/giphy.gif>
+  I help FMCG and retail teams turn sales, shopper and supply data into decisions:<br>
+  where to grow, what to promote, and what to range.
 </p>
 
 <p align="center">
-  <b>Hi, I'm Vivian – a data enthusiast with a retail and FMCG background.</b>
-</p>
-
-<p align="center">
-  I enjoy turning complex data into clear, practical insights,<br>
-  building dashboards that support real decisions, and identifying patterns that help teams improve performance
-</p>
-
-<p align="center">
-  🚀 Thanks for stopping by — feel free to explore, connect, or just say hi!
+  <a href="https://viviannguyen99.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/vivian-nguyennn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:viviannguyen.da@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-## 🛠 Tech Stack
+### 📈 What I Do
 
-### 🧮 Programming & Analytics
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-</p>
-
-### 📊 Data Visualisation & BI
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-</p>
-
-### 🗄 Databases & Tools
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
-
-### 🎨 UX/UI & Design
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
+| Commercial question | How I answer it |
+|---|---|
+| **Is the category growing, and why?** | Sales & share tracking, price / volume / mix decomposition |
+| **Are our promotions paying back?** | Promo ROI, uplift vs baseline, cannibalisation checks |
+| **What should we range, and where?** | SKU productivity, store clustering, range rationalisation |
+| **Who is buying, and who are we losing?** | Customer segmentation, RFM, basket and churn analysis |
+| **Are we in stock where it matters?** | Demand forecasting, availability and inventory KPIs |
 
 ---
 
-## 👩‍🎓 Education
+### 🗂 Featured Projects
 
-- 🎓 **Master of Business Analytics** – Macquarie University (Australia)  
-- 🎓 **Bachelor of Business Administration** – National Economics University (Vietnam)  
+| Project | Business problem | Tools | Outcome |
+|---|---|---|---|
+| [Project name](link) | e.g. Promotion effectiveness for a beverage category | SQL, Power BI | e.g. Flagged X% of promos with negative ROI |
+| [Project name](link) | e.g. Weekly retail sales performance dashboard | Python, Tableau | e.g. One KPI view for category managers |
+| [Project name](link) | e.g. Loyalty customer segmentation | Python, R | e.g. 5 segments with targeting recommendations |
+
+<p align="center"><a href="https://viviannguyen99.vercel.app/"><b>→ See full case studies on my portfolio</b></a></p>
 
 ---
 
-## 💡 About Me
+### 🛠 Toolkit
 
-- 🔍 Domain interests: **Retail, Sales, Automotive, Customer Experience**
-- 📊 Focused on: **turning data into clear business insights, dashboards, and decision support**
-- 🌱 Currently developing: **commercial analytics skills, business storytelling, and stakeholder-focused reporting**
+**Analysis:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)  
+**BI & Visualisation:** ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=000) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)  
+**Databases:** ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Commercial know-how:** Category management · Trade promotion analysis · Pricing & mix · Sell-in vs sell-out · Retail KPIs (ROS, GMROI, OSA, basket size)
+
 ---
 
-## 🤝🏻 Let’s Connect
-<p align="left">
-  <!-- Email -->
-  <a href="mailto:viviannguyen.da@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail"
-         alt="Email" width="32" height="32" style="filter: invert(1);" />
-  </a>
-  &nbsp;&nbsp;
+### 🎓 Background
 
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/vivian-nguyennn/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg"
-         alt="LinkedIn" width="32" height="32" />
-  </a>
-  &nbsp;&nbsp;
+- **Master of Business Analytics**, Macquarie University (Australia)
+- **Bachelor of Business Administration**, National Economics University (Vietnam)
+- Hands-on experience in **retail and FMCG**, working with sales, store and customer data
 
-  <!-- Portfolio -->
-  <a href="https://viviannguyen99.vercel.app/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=vercel"
-         alt="Portfolio" width="32" height="32" style="filter: invert(1);" />
-  </a>
-  &nbsp;&nbsp;
+---
 
-  <!-- LeetCode -->
-  <a href="https://leetcode.com/u/VivianNg9/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg" 
-         alt="LeetCode" width="32" height="32" style="filter: invert(1);" />
-  </a>
+<p align="center">
+  <i>Open to Commercial Analyst, Category Analyst and BI roles in FMCG & retail. Let's connect.</i>
 </p>
-
